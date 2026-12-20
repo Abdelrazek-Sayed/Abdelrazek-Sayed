@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Abdelrazek-Sayed"><img src="https://img.shields.io/badge/GitHub-Abdelrazek--Sayed-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://x.com/abdelrazeksayed"><img src="https://img.shields.io/badge/X-@abdelrazeksayed-000000?style=for-the-badge&logo=x" /></a>
+  <a href="https://x.com/sayed_zeko"><img src="https://img.shields.io/badge/X-@sayed_zeko?style=for-the-badge&logo=x" /></a>
   <img src="https://img.shields.io/badge/Cairo-Egypt-0A7EA4?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
