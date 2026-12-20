@@ -4,18 +4,9 @@
 
 <p align="center">
   <a href="https://github.com/Abdelrazek-Sayed"><img src="https://img.shields.io/badge/GitHub-Abdelrazek--Sayed-181717?style=for-the-badge&logo=github" /></a>
- 
-<p align="left">
-  <a href="https://x.com/sayed_zeko" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Follow%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
   <a href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-</p>
-
-
- 
   <a href="https://x.com/sayed_zeko" target="_blank" rel="noopener noreferrer">
   <img
     src="https://img.shields.io/badge/Follow-%40Abdelrazek-000000?style=for-the-badge&logo=x&logoColor=white"
