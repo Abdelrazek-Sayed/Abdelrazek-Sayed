@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Abdelrazek-Sayed"><img src="https://img.shields.io/badge/GitHub-Abdelrazek--Sayed-181717?style=for-the-badge&logo=github" /></a>
-  <a href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.linkedin.com/in/%E2%80%AAabdelrazek-sayed-388237153/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/sayed_zeko" target="_blank" rel="noopener noreferrer">
